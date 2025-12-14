@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36511.14 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "comparacionSimple", "comparacionSimple\comparacionSimple.csproj", "{A0A01AEA-E403-46FC-8130-D5A0B69AEE0A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A0A01AEA-E403-46FC-8130-D5A0B69AEE0A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A0A01AEA-E403-46FC-8130-D5A0B69AEE0A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A0A01AEA-E403-46FC-8130-D5A0B69AEE0A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A0A01AEA-E403-46FC-8130-D5A0B69AEE0A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D820E04A-7C1A-42D4-A983-E5EC12007103}
+	EndGlobalSection
+EndGlobal
